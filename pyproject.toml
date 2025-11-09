@@ -1,0 +1,15 @@
+[project]
+name = "datalab-doc-parser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncio>=4.0.0",
+    "beautifulsoup4>=4.14.2",
+    "datalab-python-sdk>=0.1.13",
+    "lxml>=6.0.2",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.2.1",
+]
